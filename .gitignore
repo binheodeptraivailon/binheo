@@ -1,0 +1,13 @@
+node_modules/
+desktop-app/node_modules/
+desktop-app/dist/
+mobile-app/node_modules/
+mobile-app/android/app/build/
+mobile-app/android/build/
+mobile-app/android/.gradle/
+mobile-app/android/local.properties
+data/
+uploads/
+*.apk
+.DS_Store
+Thumbs.db
